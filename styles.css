@@ -119,6 +119,11 @@ details.more[open] > summary::before { content: "Show Less"; }
   font-size: 0.85rem;
 }
 
+/* A detail card that spans the whole row (for wide diagrams) */
+.detail-grid .wide {
+  grid-column: 1 / -1;
+}
+
 /* === Buttons === */
 .btn-link {
   display: inline-block;

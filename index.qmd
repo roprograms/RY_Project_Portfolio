@@ -20,7 +20,9 @@ Welcome to my portfolio! I'm a junior Engineering major at
 hardware design, CAD and fabrication, sensors, and embedded imaging systems. This
 past summer I was an NSF undergraduate researcher at Michigan State University,
 building Python tools for a lab pipeline that screens semiconductors for
-photocatalytic water-splitting.
+photocatalytic water-splitting. I'm now on a Harvey Mudd Clinic team building a
+low-cost fluorescence-guided surgery imaging system for PATH Imaging, where I design
+the 3D-printed camera mounts and frame.
 Outside of engineering, I compete on the CMS Men's Tennis team.
 Check out my projects below!
 
@@ -31,6 +33,14 @@ Check out my projects below!
      href points to a page, optionally with #section-id to jump to that section.
      To use a real photo, change src to e.g. images/projects/e80/main.jpg -->
 <div class="proj-grid">
+  <a href="projects.html#path-imaging" class="proj-card">
+    <img class="proj-img" src="images/projects/path-imaging/prototype.jpg" alt="First prototype of the fluorescence imaging system on 3D-printed legs">
+    <div class="proj-label">
+      <p class="proj-course">Clinic · PATH Imaging</p>
+      <p class="proj-name">Fluorescence-Guided Surgery Imaging System</p>
+    </div>
+  </a>
+
   <a href="experience.html#msu-research" class="proj-card">
     <img class="proj-img" src="images/experience/msu/crystal-structure.jpg" alt="Crystal structure of a candidate compound">
     <div class="proj-label">
