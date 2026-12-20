@@ -325,6 +325,88 @@ ul.task-list li input[type="checkbox"] {
      next "---", then change the heading, id, image paths, and text. The {#id} is
      the link anchor used by the home page cards (e.g. projects.html#e80-seafloor-mapping).
      To use a real photo, change src to e.g. images/projects/e80/main.jpg -->
+<section id="path-imaging" class="level2">
+<h2 class="anchored" data-anchor-id="path-imaging">Fluorescence-Guided Surgery Imaging System</h2>
+<div class="project">
+  <div class="project-img">
+    <img src="images/projects/path-imaging/prototype.jpg" alt="First prototype: 3D-printed orange sensor plate on four printed legs, with the camera boards and electronics mounted on top">
+  </div>
+  <div class="project-text">
+    <p><strong>Role:</strong> Mechanical Design, Harvey Mudd Engineering Clinic for PATH Imaging &nbsp;|&nbsp; September 2026 – Present</p>
+    <p><strong>Overview:</strong><br>
+      In fluorescence-guided surgery (FGS), a dye is applied to tissue and lit with near-infrared light. The dye
+      glows at a longer wavelength, so a camera can show surgeons structures such as tumor edges or blood vessels
+      in real time. Commercial FGS systems cost five to six figures and usually work with only one dye. Our
+      seven-student clinic team is building a low-cost, adaptable alternative for PATH Imaging from off-the-shelf
+      parts: a Raspberry Pi compute module, a color (RGB) camera, a near-infrared fluorescence camera, standard
+      C-mount lenses and custom LED boards. My part is the mechanical subsystem: the 3D-printed mounts and frame
+      that hold both cameras, their lenses and the lights in place.</p>
+    <p><strong>Skills:</strong><br>
+      SolidWorks, Fusion 360, 3D Printing (FDM), Design for Manufacturing, Tolerancing, Optical Mounting &amp; Alignment, Prototyping</p>
+  </div>
+</div>
+
+<details class="more">
+  <summary></summary>
+  <div class="detail-grid">
+    <div class="wide">
+      <strong>How the System Works</strong>
+      <img src="images/projects/path-imaging/system-workflow.png" alt="Block diagram: LED drivers power excitation and white LEDs, which light the surgical field; fluorescence and visible optics feed two cameras into the compute module and display">
+      <p>Red excitation LEDs make the dye fluoresce while white LEDs light the whole surgical field. An emission
+        filter passes only the fluorescence to the near-infrared camera, and a second camera captures normal color
+        video. The compute module aligns the two streams and overlays them live. The system has to work from
+        450 mm away and show 24 FPS color and 10 FPS fluorescence video.</p>
+    </div>
+    <div>
+      <strong>The Mechanical Problem</strong>
+      <img src="images/projects/path-imaging/optics-concept.png" alt="Sponsor's starting concept for the fluorescence optics: detector board above a lens, with an excitation filter and a ring of LEDs">
+      <p>The sponsor's concept (above) stacks a camera board, lens, filter and LED ring. The stock lenses on the camera boards weren't sharp enough for surgery, so we switched to C-mount lenses
+        (16 mm for color, 25 mm for fluorescence). Neither board has a C-mount, so the mounts had to set each sensor
+        at the 17.526 mm flange focal distance, keep it centered and square to the lens, block stray light from the
+        weak fluorescence signal, and hold both cameras parallel so their images can be lined up in software.</p>
+    </div>
+    <div>
+      <strong>C-Mount Lens Adapter</strong>
+      <img src="images/projects/path-imaging/cmount-adapter.png" alt="CAD of the 3D-printed C-mount adapter: a square black housing with a threaded circular opening on top">
+      <p>Since neither camera board has a C-mount, I designed a 3D-printed adapter that sits over the board. The lens
+        screws into a C-mount thread modeled into the top, which sets it at the right distance from the sensor and
+        keeps it centered and square. The closed walls keep stray light off the sensor, and notches at the base
+        leave room for the board's cable.</p>
+    </div>
+    <div>
+      <strong>Sensor Board Plate</strong>
+      <img src="images/projects/path-imaging/sensor-plate.png" alt="CAD of the 100 by 100 mm sensor plate with the camera board slot, raised block and mounting holes">
+      <p>A 100 × 100 × 15 mm plate locates the camera boards and is the base everything else bolts to. A 2 mm
+        ledge seats each board flat, a relief pocket clears the parts on the back, and a raised 14 × 14 mm block
+        lifts the color camera so it sits level with the fluorescence camera. M3 holes take the LED holder and legs.</p>
+    </div>
+    <div>
+      <strong>LED Ring Holder</strong>
+      <img src="images/projects/path-imaging/led-holder.png" alt="CAD of the LED ring holder: an arm rising from a base to a ring plate with a flattened clearance side">
+      <p>This bolts to the plate with two M3 screws and holds the red LED ring 52–56 mm above it, centered over the
+        fluorescence lens. A rib stiffens the arm, and one side of the ring is flattened so it clears the
+        neighboring color lens.</p>
+    </div>
+    <div>
+      <strong>Legs &amp; White LED Frame</strong>
+      <img src="images/projects/path-imaging/legs-and-frame.png" alt="CAD of the two-part printed legs and the white LED frame with four leg holes and a plus-shaped opening">
+      <p>Four 20 mm square legs hold the plate 440 mm up. Each leg prints in two halves, joined by a peg and an
+        M3 cross-bolt with a captured nut, and has a brass heat-set insert for the plate screws. A 146.6 mm frame
+        slides over the legs to hold the four white LED strips. Its plus-shaped cutout keeps the cameras' view clear.</p>
+    </div>
+    <div>
+      <strong>Prototype &amp; Next Steps</strong>
+      <img src="images/projects/path-imaging/prototype.jpg" alt="First low-resolution prototype assembled on the lab bench">
+      <p>Every part is printed in PLA, so we can test a design change the same day. The critical faces are oriented
+        in the printer's most accurate plane, and holes get +0.1 mm clearance based on test prints. The first
+        prototype was built this fall and imaged a fluorescent dye. Testing showed the PLA filter holder warps
+        after about 30 seconds near the hot red LEDs, so next we're measuring board temperatures with a thermal camera and
+        checking them against a thermal simulation to plan the cooling for the spring version.</p>
+    </div>
+  </div>
+</details>
+<hr>
+</section>
 <section id="e80-seafloor-mapping" class="level2">
 <h2 class="anchored" data-anchor-id="e80-seafloor-mapping">Low-Cost 3D Seafloor Mapping Robot</h2>
 <div class="project">
